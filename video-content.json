@@ -1,0 +1,13 @@
+{
+  "schema": "lyutich-videos/v1",
+  "videos": [
+    {
+      "oid": "-232873225",
+      "id": "456239052",
+      "published": true,
+      "title": "Мы - Лютич",
+      "date": "2026-11-29",
+      "description": "Видео с наших тренировок и не только"
+    }
+  ]
+}

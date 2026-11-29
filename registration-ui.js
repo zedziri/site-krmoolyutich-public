@@ -1,0 +1,20 @@
+(()=>{
+const section=document.getElementById('registration');
+if(!section||typeof HTMLDialogElement==='undefined'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+const style=document.createElement('style');
+style.textContent=`.registration-content{padding:24px;max-width:1000px;margin:auto;box-sizing:border-box}.registration-content h2{margin-bottom:24px}.registration-content .requisites{grid-template-columns:repeat(2,minmax(0,1fr))}.registration-content dd{overflow-wrap:anywhere}#registration-modal{box-sizing:border-box;width:min(1000px,96vw);max-width:96vw;max-height:90vh;max-height:90dvh;margin:auto;padding:0;border:1px solid #b52428;border-radius:12px;background:#f6f5f1;color:#222;overflow:auto}#registration-modal::backdrop{background:rgb(0 0 0 / 78%)}.registration-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 16px;background:#161616;color:#fff}.registration-close{min-height:44px;padding:8px 14px;border:1px solid #df454a;border-radius:6px;background:#8e2023;color:#fff;font:inherit;cursor:pointer}.registration-close:focus-visible{outline:3px solid white;outline-offset:3px}@media(max-width:600px){.registration-content{padding:18px}.registration-content .requisites{grid-template-columns:1fr}}`;
+document.head.append(style);
+const dialog=document.createElement('dialog');dialog.id='registration-modal';dialog.setAttribute('aria-labelledby','registration-title');
+const toolbar=document.createElement('div');toolbar.className='registration-toolbar';
+const label=document.createElement('span');label.textContent='КРМОО «ЛЮТИЧ»';
+const close=document.createElement('button');close.type='button';close.className='registration-close';close.textContent='Закрыть ×';close.autofocus=true;
+toolbar.append(label,close);dialog.append(toolbar,section);document.body.append(dialog);
+let previousOverflow='',opener=null;
+const open=target=>{if(dialog.open)return;opener=target||null;previousOverflow=document.documentElement.style.overflow;dialog.showModal();document.documentElement.style.overflow='hidden';close.focus();};
+document.addEventListener('click',event=>{const link=event.target.closest('a[href]');if(!link)return;const url=new URL(link.href,document.baseURI);if(url.origin===location.origin&&url.pathname===location.pathname&&url.hash==='#registration'){event.preventDefault();open(link);}});
+close.addEventListener('click',()=>dialog.close());
+dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();});
+dialog.addEventListener('close',()=>{document.documentElement.style.overflow=previousOverflow;if(location.hash==='#registration')history.replaceState(null,'',location.pathname+location.search);if(opener)opener.focus({preventScroll:true});});
+window.addEventListener('hashchange',()=>{if(location.hash==='#registration')open();});
+if(location.hash==='#registration')open();
+})();

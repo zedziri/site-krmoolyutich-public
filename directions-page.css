@@ -1,0 +1,10 @@
+#directions .directions-lead{max-width:78ch;line-height:1.85}
+#directions .directions-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
+#directions .directions-cards .card{min-width:0;padding:28px;border:1px solid #deddd8;border-top:3px solid #b52428;border-radius:10px;background:#fff;box-shadow:0 4px 18px #00000005}
+#directions .directions-cards .card:nth-child(2){background:#fff}
+#directions .directions-cards h3{margin:18px 0 14px;font-size:clamp(21px,2vw,26px);line-height:1.4}
+#directions .directions-cards p{line-height:1.85}
+#directions .directions-cards small{font-size:11px;letter-spacing:.04em}
+#directions .home-actions{margin-top:30px}
+@media(max-width:1000px){#directions .directions-cards{grid-template-columns:1fr}#directions .directions-cards .card{padding:28px}#directions .directions-cards p{max-width:85ch}}
+@media(max-width:720px){#directions .directions-cards{gap:16px}#directions .directions-cards .card{padding:24px}}

@@ -1,0 +1,67 @@
+{
+  "schema": "lyutich-vk-photos/v1",
+  "owner_id": -232873225,
+  "album_id": 312432978,
+  "photos": [
+    {
+      "id": "457239242",
+      "published": true,
+      "src": "https://sun9-51.userapi.com/s/v1/ig2/0MIgO3ro5EolrLEzsh87qyrZt-W6DjM4KmHDs7bTBob8VNxnCbE1M5F7hk85iklfkVSWrDphJRR1z9HN_MDaWptVSHbdMQ.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1086x1448&from=bu&cs=1086x0",
+      "url": "https://vk.ru/photo-232873225_457239242",
+      "alt": "Фотография КРМОО «ЛЮТИЧ» — 457239242",
+      "caption": "",
+      "date": "2026-11-25",
+      "timestamp": 1795578766,
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "id": "457239241",
+      "published": true,
+      "src": "https://sun9-54.userapi.com/s/v1/ig2/7Ij6ZHtkj9Y5w_TYLwXoZn7ZDezr5zU8vyZRFTlh6xwdR4xdAG6htRQJt_EET-KJauuGdpJtMo1EAhwZ5NAas3ru.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1233x925&from=bu&cs=1233x0",
+      "url": "https://vk.ru/photo-232873225_457239241",
+      "alt": "Фотография КРМОО «ЛЮТИЧ» — 457239241",
+      "caption": "",
+      "date": "2026-11-25",
+      "timestamp": 1795578764,
+      "width": 1233,
+      "height": 925
+    },
+    {
+      "id": "457239219",
+      "published": true,
+      "src": "https://sun9-49.userapi.com/s/v1/ig2/uDNn0A707no8T7h9-fhilWCrGekTdpMhDV_H-Z-P6-AEfq8Kah97RNf7V-JpEGNbsWr2zDP7IfVC9S_8J4-XDeLl6kKdqQ.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,1600x1600&from=bu&cs=1600x0",
+      "url": "https://vk.ru/photo-232873225_457239219",
+      "alt": "Фотография КРМОО «ЛЮТИЧ» — 457239219",
+      "caption": "",
+      "date": "2026-11-05",
+      "timestamp": 1793914772,
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "id": "457239218",
+      "published": true,
+      "src": "https://sun9-63.userapi.com/s/v1/ig2/5DexLh7pVJoeCqlOwsimdUSp5gs7VURZAvte7Nd_C94LTNhQJre5ttwmdWqFp4ZotuYwqpTxJA-3yw7m4EaBrxGB.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440&from=bu&cs=1440x0",
+      "url": "https://vk.ru/photo-232873225_457239218",
+      "alt": "Фотография КРМОО «ЛЮТИЧ» — 457239218",
+      "caption": "",
+      "date": "2026-11-05",
+      "timestamp": 1793912288,
+      "width": 1440,
+      "height": 1440
+    },
+    {
+      "id": "457239217",
+      "published": true,
+      "src": "https://sun9-82.userapi.com/s/v1/ig2/m2nLhaTSK1H7resl_0cLaRbbQSpVRaROJAffLsbysVBgqPN6Zh-MqJ1lbqJlXApdE5d6CAySpSWz8q6orOu8018A.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x720,1440x810,1996x1123&from=bu&cs=1280x0",
+      "url": "https://vk.ru/photo-232873225_457239217",
+      "alt": "Фотография КРМОО «ЛЮТИЧ» — 457239217",
+      "caption": "",
+      "date": "2026-11-05",
+      "timestamp": 1793912285,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

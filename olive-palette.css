@@ -1,0 +1,49 @@
+/* Muted dark backgrounds; light sections and behavior are unchanged. */
+body .header{background:#10120fee}
+body .header .nav-submenu{background:linear-gradient(135deg,#22251f 0%,#171c14 45%,#0c0f0b 100%)}
+body footer.site-footer{background:linear-gradient(120deg,#141712,#10120f)}
+body :is(#site-search-dialog,#charter-viewer,#registration-modal,dialog.photo-viewer){background-color:#10120f}
+body #site-search-dialog .ss-top,body #charter-viewer .charter-toolbar,body #registration-modal .registration-toolbar,body dialog.photo-viewer .photo-viewer__top{background-color:#181b16}
+body #registration-modal .registration-content{background:#141712}
+body #site-search-dialog .ss-results li{background:#181b16}
+body #site-search-dialog #site-search-input{background:#0d0f0c}
+body #charter-viewer .charter-fallback{background:#141712}
+body dialog.photo-viewer .photo-zoom-viewport{background:#0b0d0a}
+/* Video control: coherent graphite and red. */
+body .hero #video-toggle{background:#171717ed;border-color:#8e3438;color:#f4f4f4;box-shadow:0 3px 12px #0004;transition:background-color .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease}
+body .hero #video-toggle:focus-visible{outline:3px solid #d95a60;outline-offset:4px;border-color:#d95a60}
+/* Primary navigation: horizontal highlight only, no vertical inset marker. */
+body .header .header__list a.header__list-link:not(.nav-join),body .header .nav-dropdown>summary{box-shadow:none;transition:color .2s ease,background-color .2s ease}
+body .header .header__list a.header__list-link:not(.nav-join):focus-visible,body .header .nav-dropdown>summary:focus-visible{box-shadow:none}
+body .header .header__list a.header__list-link:not(.nav-join)::after,body .header .nav-dropdown>summary::after{background:linear-gradient(90deg,#ef6269,#b5242833);height:1px}
+body .site-footer .site-footer__group a::after{background:linear-gradient(90deg,#ef6269,#b5242833)}
+@media(hover:hover) and (pointer:fine){
+body .hero #video-toggle:not(:disabled):hover{background:#32191bf2;border-color:#d95a60;box-shadow:0 4px 16px #b5242833,inset 0 0 0 1px #b5242826}
+body .header .header__list a.header__list-link:not(.nav-join):hover,body .header .nav-dropdown>summary:hover{color:#ff9297;background:#b5242820;box-shadow:none;transform:none}
+body .site-footer .site-footer__group a:hover{color:#ff9297;background:#b5242820;box-shadow:inset 2px 0 #d9363c;transform:none}
+body .site-footer .site-footer__brand:hover{color:#ff9297;text-shadow:0 0 14px #b5242840}
+}
+@media(prefers-reduced-motion:reduce){body .hero #video-toggle,body .header .header__list a.header__list-link:not(.nav-join),body .header .nav-dropdown>summary{transition:none!important}}
+
+/* Red feedback for modal controls; no behavior changes. */
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control){position:relative;isolation:isolate;overflow:hidden;background:#1c1c1c;border-color:#793238;color:#f4f4f4;box-shadow:inset 0 -1px #b5242833;transition:background-color .2s ease,border-color .2s ease,box-shadow .2s ease,transform .15s ease}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control)::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 35%,#e35c6233 48%,#ffb7ba88 50%,#e35c6233 52%,transparent 65%);transform:translateX(-150%);pointer-events:none}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control):not(:disabled):focus-visible{outline:3px solid #d95a60;outline-offset:3px;border-color:#d95a60;background:#32191b;box-shadow:inset 0 -2px #dc4c54}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) a:not(.charter-control){transition:color .2s ease,text-decoration-color .2s ease,box-shadow .2s ease;text-underline-offset:4px}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) button:disabled::after{display:none}
+@media(hover:hover) and (pointer:fine){
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control):not(:disabled):hover{background:#32191b;border-color:#df666d;color:#fff;box-shadow:0 0 14px #b5242826,inset 0 -2px #dc4c54;transform:none}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control):not(:disabled):hover::after{animation:modal-control-sweep .65s ease-out 1}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) a:not(.charter-control):hover{color:#ffb3b7;text-decoration:underline;text-decoration-color:#e15a62;box-shadow:inset 0 -1px #b5242866}
+}
+body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control):not(:disabled):active{transform:scale(.97);background:#431d21}
+@keyframes modal-control-sweep{from{transform:translateX(-150%)}to{transform:translateX(150%)}}
+/* Restrained gradients, confined to dark interface surfaces. */
+body .header .nav-submenu{background:linear-gradient(135deg,#22251f 0%,#171c14 45%,#0c0f0b 100%)}
+body footer.site-footer{background:radial-gradient(ellipse at 0 0,#66282d1f,transparent 60%),linear-gradient(120deg,#181b16,#10120f)}
+body #site-search-dialog .ss-top,body #charter-viewer .charter-toolbar,body #registration-modal .registration-toolbar,body dialog.photo-viewer .photo-viewer__top{background:linear-gradient(115deg,#1d2119,#141712 65%,#10120f)}
+@media(prefers-reduced-motion:reduce){body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a){transition:none!important}body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control)::after{display:none;animation:none!important}body dialog:is(#site-search-dialog,#charter-viewer,#registration-modal,.photo-viewer) :is(button,a.charter-control):active{transform:none}}
+
+/* White page canvas; explicit dark components remain scoped. */
+body{background:#fff}
+body.subpage main.page-main{background:#fff;color:var(--ink)}
