@@ -24,6 +24,23 @@
       "full_text": "Мы рады вам представить наш собственный сайт для нашей организации!",
       "images": [],
       "videos": []
+    },
+    {
+      "id": "8aa5db83-2283-409e-92ed-b11c61ff3ca9",
+      "source": "site-editor/v1",
+      "published": true,
+      "title": "Мы на девятом республиканском фестивале казачьего творчества «День матери-казачки»!",
+      "date": "2026-12-05",
+      "text": "ㅤ",
+      "full_text": "Мы приняли участие в девятом республиканском фестивале казачьего творчества «День матери-казачки» в селе «Бея»!\n\nВсем спасибо огромное за громкие аплодисменты и незабываемые эмоции, которые мы получили на фестивале. Это было круто.\n\nЖдем следующий год!",
+      "images": [
+        "https://sun9-51.vkuserphoto.ru/s/v1/ig2/u-nt3eglpOgzcIOvLYDvLNG2wJVokfhUGmexlyVLhrT81zfWRuGJms55nc2umrnSakCWr77da_OxXm5JiqZXMYfxEM2mcw.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,1920x1440&from=bu&u=4-D3jiBp8G-F2G0o1JSGgfMzcPnFFeyrt7DyNsedA3Y&cs=1080x0",
+        "https://sun9-37.vkuserphoto.ru/s/v1/ig2/LQZAyIX4OBCcSYd7K9DklFdalaXLaa9jKe_HRTgwVN7Dv6EptiUju_5youfjcK7jl4Df14B_6KNI7MJy-gCxXlQz1X92cw.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,1920x1440&from=bu&u=64rmvfhnTAe-KkKoE-KPuGaUmcU-2wAo0cvDGH3p504&cs=1080x0",
+        "https://sun9-6.vkuserphoto.ru/s/v1/ig2/lEkPXPoG1AI18vCdu6UE_DfHbnByUZX_sn-quiP3hcpnKAz0Gsq0GF8kZ6kqm_pkKspnaWHXuBCuSeY5EPERxRo9.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1175x881&from=bu&u=hGDwBj4tAc_7GBxNOcBuhLsob-38ctJaUiFaBnbVF4w&cs=1080x0"
+      ],
+      "videos": [
+        "https://vkvideo.ru/video-232873225_456239057"
+      ]
     }
   ],
   "photos": []
